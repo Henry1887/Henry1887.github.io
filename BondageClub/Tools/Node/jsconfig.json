@@ -1,0 +1,18 @@
+{
+	"compilerOptions": {
+		"module": "commonjs",
+		"target": "ES2022",
+		"lib": ["es2022"],
+		"checkJs": true,
+		"strict": true,
+		"noImplicitAny": false
+	},
+	"include": [
+		"../../Assets/Female3DCG/Female3DCG_Types.d.ts",
+		"../../Scripts/Typedef.d.ts",
+		"."
+	],
+	"exclude": [
+		"Scripts/MessagesPatch.d.ts"
+	]
+}

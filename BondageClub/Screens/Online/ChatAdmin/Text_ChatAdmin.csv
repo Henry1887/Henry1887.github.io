@@ -1,0 +1,38 @@
+RoomName,Room Name
+RoomLanguage,Language
+RoomDescription,Description
+RoomBanList,Ban List
+RoomAdminList,Administrator List
+RoomPrivate,Private
+RoomLocked,Locked
+RoomSize,Size (2-20)
+UseMemberNumbers,"Use member numbers, separated by commas (ex: 3571,541,7001)"
+QuickbanBlackList,Ban blacklist
+QuickbanGhostList,Ban ghostlist
+AddOwnerAdminList,Add Owner
+AddLoverAdminList,Add Lovers
+AdminOnly,Room settings can only be updated by administrators
+Background,Background
+Save,Save
+Exit,Exit
+Cancel,Cancel
+UpdatingRoom,Updating the chat room...
+ResponseRoomAlreadyExist,This room name is already taken
+ResponseAccountError,"Account error, please try to relog"
+ResponseInvalidRoomData,Invalid chat room data detected
+BlockCategory,Block Categories
+RoomCustomization,Customization
+MapNever,Don't use maps
+MapHybrid,Allow on and off
+MapAlways,Only use maps
+Game,No Game
+GameClubCard,Club Card
+GameLARP,LARP
+GameMagicBattle,Magic Battle
+GameGGTS,GGTS
+LanguageEN,English
+LanguageFR,French
+LanguageES,Spanish
+LanguageDE,German
+LanguageCN,Chinese
+LanguageRU,Russian

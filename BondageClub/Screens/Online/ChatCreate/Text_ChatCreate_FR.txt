@@ -1,0 +1,63 @@
+###Interface
+Enter your room information
+Entrez l'information de votre salon
+Room Name
+Nom du Salon
+(Letters & numbers only)
+(Lettres et chiffres seulement)
+Description
+Description
+Description of the room (Letters & numbers only)
+Description du salon (Lettres et chiffres seulement)
+Private (Need exact name to find it)
+Privé (Nom exact nécéssaire pour le retrouver)
+Locked (Only admins can leave or enter)
+Verrouillée (Seulement les admins peuvent entrées/quittées)
+Background
+Fond
+Size (2-20)
+Taille (2 à 20)
+Create
+Créer
+Cancel
+Annuler
+Exit
+Quitter
+Creating your room...
+Creation en cours...
+This room name is already taken
+Ce nom est déjà pris
+Account error, try to relog
+Erreur de compte, reconnectez
+Invalid room data
+Données invalides de compte
+Room created, joining it...
+Salon créé, vous vous y rendez...
+Selection
+Sélection
+Ban List
+Liste de membres bannies
+Administrator List
+Liste d'administratrices
+Select the background
+Sélection du fond
+Use member numbers separated by commas (ex: 2313, 12401, ...)
+Utiliser des numéros de membre séparés par des virgules (ex: 2313, 12401)
+Use member numbers separated by commas (ex: 16780, ...)
+Utiliser des numéros de membre séparés par des virgules (ex: 16780, ...)
+Ban blacklist
+Liste noire
+Ban ghostlist
+Liste Phantôme
+Add Owner
+Maitresse
+Add Lovers
+Amantes
+Block Categories
+Categories bloquées
+No Game
+Pas de jeu
+LARP
+LARP
+(Click anywhere to return)
+(Cliquer pour revenir)

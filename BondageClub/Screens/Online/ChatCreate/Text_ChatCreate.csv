@@ -1,0 +1,43 @@
+EnterRoomInfo,Enter your room information
+RoomName,Room Name
+NameExplanation,(Letters & numbers only)
+RoomDescription,Description
+RoomLanguage,Language
+DescriptionExplanation,Description of the room (Letters & numbers only)
+RoomBanList,Ban List
+RoomAdminList,Administrator List
+RoomPrivate,Private (Need exact name to find it)
+RoomLocked,Locked (Only admins can leave or enter)
+MapNever,Never use the map exploration
+MapHybrid,"Hybrid map, can go on and off"
+MapAlways,"Only use the map, no regular chat"
+RoomBackground,Select the background
+RoomSize,Size (2-20)
+Create,Create
+Exit, Exit
+ShowAll,Selection
+CreatingRoom,Creating your room...
+ResponseRoomAlreadyExist,This room name is already taken
+ResponseAccountError,"Account error, try to relog"
+ResponseInvalidRoomData,Invalid room data
+ResponseChatRoomCreated,"Room created, joining it..."
+UseMemberNumbersAdmin,"Use member numbers separated by commas (ex: 2313, 12401, ...)"
+UseMemberNumbersBan,"Use member numbers separated by commas (ex: 16780, ...)"
+QuickbanBlackList,Ban blacklist
+QuickbanGhostList,Ban ghostlist
+AddOwnerAdminList,Add Owner
+AddLoverAdminList,Add Lovers
+Background,Background
+BlockCategory,Block Categories
+Game,No Game
+GameClubCard,Club Card
+GameLARP,LARP
+GameMagicBattle,Magic Battle
+GameGGTS,GGTS
+ReturnMenu,(Click anywhere to return)
+LanguageEN,English
+LanguageFR,French
+LanguageES,Spanish
+LanguageDE,German
+LanguageCN,Chinese
+LanguageRU,Russian

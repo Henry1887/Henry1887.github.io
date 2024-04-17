@@ -1,0 +1,108 @@
+(Two maids grab you and escort you to their quarters.  Another maid addresses you.)  Your owner sent you here to work.
+（两个女仆把你架出了房间来到了宿舍,并且给你换了衣服）你的主人把你送到这里，来进行工作
+Talk to everyone
+和所有人说话
+Whisper to
+悄悄话
+Whisper from
+悄悄话来自
+Keep only 20 messages
+只保留最后20条消息
+Your character profile
+你的角色档案
+Room administration
+房间管理
+Turn room customization on
+打开房间自定义
+Turn room customization off
+关闭房间自定义
+View next 10 characters
+查看之后10个角色
+View previous 10 characters
+查看之前10个角色
+Go to character view
+前往角色视图
+Go to map view
+前往地图视图
+Kneel down / Stand up
+跪下/站起
+Show / hide character icons
+显示/隐藏角色图标
+Take a picture
+拍照
+Dress your character
+更换服装
+Leave this chat room
+离开房间
+Stop leaving
+放弃离开
+Game options
+游戏选项
+An orgasm is coming!
+高潮即将来临!
+Resist!
+抵抗!
+Try to resist
+尝试抵抗
+Surrender
+投降
+Recovering from an orgasm...
+从高潮中恢复...
+<strong>Help: KeyWord</strong>
+<strong>帮助: 关键词</strong>
+command: no such command
+command:没有该命令
+command: prerequisite check failed
+command:发送前检查失败
+HELP IS MISSING
+帮助不见啦!!!
+Friendlist:
+好友列表:
+Ghostlist:
+忽视列表:
+Whitelist:
+白名单:
+Blacklist:
+黑名单:
+Whisper target was not found:
+找不到悄悄话目标：
+No message provided.
+没有提供信息。
+You can whisper to: $TargetsClick on the name or use the member number.
+你可以和$Targets说悄悄话。点击名字或者使用用户编号。
+Whispering to
+说悄悄话
+You're no longer whispering.
+你停止说悄悄话
+Specify the member number or name to whisper to.
+指定你要说悄悄话的用户编号或者名字。
+Send a message starting with \ and it will escape any message. Example: \/message will send /message. \*emote will send *emote.
+发送以\开始的消息，会转义消息。例如：\/message会发送/message。\*emote会发送*emote。
+(Two nurses wearing futuristic gear grab you and carry you to the Asylum.  Another nurse is waiting for you there.)  Welcome.  Don't be scared.
+（两个穿着未来装备的护士抓住你，把你带到收容所。另一名护士在那里等着你）欢迎，不要害怕
+Talking is forbidden when your owner is present.
+当你的主人在场时，禁止说话
+Emoting is forbidden when your owner is present.
+当你的主人在场时，禁止发送心里话
+Whispering to others is forbidden when your owner is present.
+当你的主人在场时，禁止对其他人发送悄悄话
+Changing pose is forbidden when your owner is present.
+当你的主人在场时，禁止改变姿势
+Accessing yourself is forbidden when your owner is present.
+当你的主人在场时，禁止接触自己
+Accessing others is forbidden when your owner is present.
+当你的主人在场时，禁止接触他人
+PLAYERNAME has been selected randomly to start the game.
+PLAYERNAME被随机选择开始游戏。
+PLAYERNAME has joined the Club Card game.
+PLAYERNAME加入了俱乐部卡牌游戏。
+The current map data has been copied to your clipboard.  Paste it somewhere else to save it.
+当前地图数据已经复制到了你的剪贴板中。粘贴到其他地方来保存。
+There's no map data to copy.
+没有可以复制的地图数据。
+Your pasted map data is loaded.
+你复制的地图数据已经加载。
+Your pasted map data cannot be loaded.
+你粘贴的地图数据无法加载
+Only room administrators can paste the map.
+只有房间管理员能够粘贴地图。

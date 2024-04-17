@@ -1,0 +1,700 @@
+Exit the game
+退出游戏
+Apartment
+公寓
+Cottage
+小屋
+House
+房屋
+Mansion
+豪宅
+Manor
+庄园
+Fame:
+声望：
+Money:
+金钱：
+Play this card
+打出这张卡牌
+Draw and end your turn
+抽牌并结束你的回合
+End your turn
+结束你的回合
+Select this card
+选择这张牌
+Don't play this card
+不打出这张牌
+Go bankrupt
+宣布破产
+Concede the game
+认输
+Stop watching
+停止观战
+SOURCEPLAYER conceded and left the game.
+SOURCEPLAYER认输并离开了游戏。
+SOURCEPLAYER stopped watching and left the game.
+SOURCEPLAYER结束观战并离开了了游戏。
+Yes
+是
+No
+否
+Deck #
+套牌#
+Play
+打出
+Your opponent has this card you can win:
+你得队友拥有这张你可以赢得的卡牌：
+You've reached 100 Fame and won this card:
+你到达了100声望并赢得了这张卡牌：
+PLAYERNAME's deck isn't valid.  Using the default deck instead.
+PLAYERNAME的牌组不合规则。改为使用默认牌组。
+Select the deck to play with.
+选择要游玩的套牌。
+Waiting for deck selection.
+等待选择牌组。
+PLAYERNAME's deck is selected.
+PLAYERNAME选择了牌组。
+Go bankrupt and start a fresh new club?
+宣布破产并重新开始一个新的俱乐部？
+Do you really want to concede this game?
+你真的想要在这场游戏里认输吗？
+Do you want to stop watching this game?
+你想要停止观战这场游戏吗？
+SOURCEPLAYER went bankrupt and started a new club.
+SOURCEPLAYER破产了，并并开始了一个新的俱乐部。
+Congratulations!  You've reached 100 Fame and won the game.
+恭喜！你达到了100声望，并赢得了这场游戏。
+Your opponent reached 100 Fame and won the game.
+你的对手达到了100声望并赢得了游戏。
+PLAYERNAME reached 100 Fame and won the game.
+PLAYERNAME达到了100声望并赢得了游戏。
+End the game
+结束游戏
+Your opponent is playing...
+你的对手正在打出卡牌……
+Watching the game...
+观战游戏中……
+PLAYERNAME plays CARDNAME.
+PLAYERNAME打出了CARDNAME。
+PLAYERNAME plays CARDNAME on the opponent's board.
+PLAYERNAME将CARDNAME打出到了对手的区域。
+PLAYERNAME can play another card.  The turn continues.
+PLAYERNAME可以打出另一张卡牌。回合继续。
+You've been chosen to start the game.  Select a card to play or end your turn by drawing.
+由你开始游戏。选择一张卡牌打出，或者抽牌来结束回合。
+Your opponent has been chosen to start the game.  Please wait for her move.
+由你的对手开始游戏。请等待她的行动。
+PLAYERNAME has been selected to start.  Both players must pick a deck.
+PLAYERNAME选择了开始。每位玩家必须选择一个牌组。
+SOURCEPLAYER FAMEMONEY.  It's OPPONENTPLAYER turn.
+SOURCEPLAYER FAMEMONEY。现在是OPPONENTPLAYER的回合。
+SOURCEPLAYER draws a card.  FAMEMONEY.  It's OPPONENTPLAYER's turn.
+SOURCEPLAYER抽了一张牌。FAMEMONEY。现在是OPPONENTPLAYER的回合。
+Get Cottage (MONEY)
+获得小屋(MONEY)
+Get House (MONEY)
+获得房屋(MONEY)
+Get Mansion (MONEY)
+获得豪宅(MONEY)
+Get Manor (MONEY)
+获得庄园(MONEY)
+PLAYERNAME upgraded to Cottage for MONEYAMOUNT Money.
+PLAYERNAME花费MONEY升级到小屋。
+PLAYERNAME upgraded to House for MONEYAMOUNT Money.
+PLAYERNAME花费MONEY升级到房屋。
+PLAYERNAME upgraded to Mansion for MONEYAMOUNT Money.
+PLAYERNAME花费MONEY升级到豪宅。
+PLAYERNAME upgraded to Manor for MONEYAMOUNT Money.
+PLAYERNAME花费MONEY升级到庄园。
+SOURCEPLAYER gained AMOUNT Fame.
+SOURCEPLAYER获得了AMOUNT声望。
+SOURCEPLAYER gained AMOUNT Money.
+SOURCEPLAYER获得了AMOUNT金钱。
+SOURCEPLAYER lost AMOUNT Fame.
+SOURCEPLAYER失去了AMOUNT声望。
+SOURCEPLAYER lost AMOUNT Money.
+SOURCEPLAYER失去了AMOUNT金钱。
+SOURCEPLAYER stole AMOUNT Fame from OPPONENTPLAYER.
+SOURCEPLAYER从OPPONENTPLAYER偷取了AMOUNT声望。
+SOURCEPLAYER stole AMOUNT Money from OPPONENTPLAYER.
+SOURCEPLAYER从OPPONENTPLAYER偷取了AMOUNT金钱。
+CARDTITLE leaves SOURCEPLAYER's club.
+CARDTITLE离开了SOURCEPLAYER俱乐部。
+CARDTITLE event is removed.
+CARDTITLE事件被移除。
+CARDTITLE event has expired.
+CARDTITLE事件已经失效。
+Chat here...
+在这里聊天……
+Liability
+闹事者
+Staff
+工作人员
+Police
+警察
+Criminal
+罪犯
+Fetishist
+恋物癖者
+Porn Actress
+色情演员
+Maid
+女仆
+Asylum Patient
+收容所病人
+Asylum Nurse
+收容所护士
+Dominant
+支配者
+Mistress
+女主人
+ABDL Baby
+ABDL宝宝
+ABDL Mommy
+ABDL妈咪
+College Student
+大学学生
+College Teacher
+大学老师
+Online Player
+在线玩家
+Kinky Neighbor
+变态邻居
++2 Money per turn if Cute Girl Next Door is present.
+如果可爱邻家女孩在场，每回合+2金钱。
+Cute Girl Next Door
+可爱邻家女孩
+<F>The neighborhood is getting better everyday.
+<F>每天邻居都在变得更好。
+Voyeur
+窥视癖
++4 Money per turn if Exhibitionist is present.
+如果露出癖在场，每回合+4金币。
+Exhibitionist
+露出癖
+<F>We prefer the term naturist.
+<F>我们更喜欢自然主义者这个称呼。
+Party Animal
+聚会动物
+<F>The best plans always begin by: Hold my beer.
+<F>最好的计划开头：拿起我的啤酒。
+Auctioneer
+拍卖师
+Double all bonuses from auctions.
+拍卖所有收益翻倍。
+Uptown Girl
+上城女孩
+<F>She's been living in her white bread world.
+<F>她活在她的精致世界里。
+Tourist
+游客
+<F>I'll need a vacation from my vacation.
+<F>我的假期需要一个假期。
+Diplomat
+交涉家
+<F>Business or leasure?  Pain and pleasure.
+<F>业务或休闲？痛苦和快乐。
+Gambler
+赌徒
++4 Money when she enters your club.
+当她进入你的俱乐部时，+4金钱。
+Red Twin
+红色双子
+<F>We don't share minds but can share orgasms.
+<F>我们不能共享思维，但能共享高潮。
+Blue Twin
+蓝色双子
++4 Fame per turn if Red Twin is present.
+如果红色双子在场，每回合+4声望。
+Rope Bunny
+小绳兔
++2 Money per turn if at least one Dominant is present.
+如果至少一个支配者在场，每回合+2金钱。
+Shy Submissive
+羞涩顺从者
+Will leave your club at end of turn if there are more than 6 members.
+如果有超过6个会员在场，在回合结束时会离开你的俱乐部。
+Rope Sensei
+绳艺老师
+<F>ロープを尊重する
+<F>（日语）尊重绳子
+LARP Queen
+LARP女王
+<F>For my next quest, I need enchanted ropes, love potions and a cursed chastity belt.
+<F>在我的下个任务里，我需要附魔绳子，情欲药剂以及一个诅咒贞操带。
+Local Influencer
+地区领袖
+You lose 4 Money and draw a card when she enters your club.
+当她进入你的俱乐部时，你失去4金钱，并抽一张牌。
+Wannabe Princess
+梦想公主
++2 Fame per turn if your building level is a Manor.
+如果你的建筑等级是庄园，每回合+2声望。
+Waitress
+女招待
++1 Money per turn if Party Animal is present.  +1 Money per turn if Tourist is present.
+如果聚会动物在场，每回合+1金钱。如果游客在场，每回合+1金钱。
+Bouncer
+门卫
+<F>Your ass will bounce on the street if you make me mad.
+<F>如果你惹我生气，你的屁股会撞上街。
+Accountant
+会计
++1 Money per turn at House level or better.  +1 Money per turn at Manor level.
+如果在房屋等级或更高，每回合+1金钱。如果在庄园等级，每回合+1金钱。
+Secretary
+秘书
+Your 3 turns event cards will last one extra turn.
+你的3回合时间卡牌能额外持续一回合。
+Associate
+助理
+You can play one extra card per turn.
+每回合你能打出额外一张卡牌。
+Human Resource
+人力资源
+Draw an extra card each time you end your turn by drawing a card.
+每当你通过抽牌结束回合时，抽额外一张卡牌。
+Policewoman
+女警察
+<F>I took the job for the free handcuffs.
+<F>我为了免费的手铐选择这个工作。
+Pusher
+毒贩
++3 Money per turn for Junkie and +1 Money per turn for Sidney.   Leave the club at end of turn if a Police is present.
+如果瘾君子在场，每回合+3金钱，并且如果Sidyney在场，每回合+1金钱。如果警察在场，在回合结束时会离开俱乐部。
+Junkie
+瘾君子
+Leave club at end of turn if a Police is present.
+如果警察在场，在回合结束时会离开俱乐部。
+Zealous Cop
+狂热条子
+<F>Rules are rules, and I'll make sure they will be followed.
+<F>规则就是规则，我会保证规则被遵守。
+Gangster
+歹徒
++2 Money per turn per Criminal present.  Leave the club at end of turn if a Police is present.
+每有一个罪犯在场，每回合+2金钱。如果警察在场，在回合结束时会离开俱乐部。
+Paroled Thief
+假释小偷
+Opponent gets +1 Money at end of turn.  Leave the club at end of turn if a Police is present.
+对手在回合结束时，+1金钱。如果警察在场，在回合结束时会离开俱乐部。
+Police Cadet
+警察学院
+<F>Hey!  Give me back my keys!
+<F>嘿！把我的钥匙还给我！
+Stepmother
+继母
+Removes all Police and Liability members from your club when she enters.
+当她进入你的俱乐部时，从你的俱乐部移除所有的警察和闹事者。
+Sheriff
+警长
+Draw 2 cards when she enters your club.
+当她进入你的俱乐部时，抽2张卡牌。
+Maid Lover
+女仆爱好者
++1 Money per turn for each Maid present.
+每有一个女仆在场，每回合+1金钱。
+Diaper Lover
+尿布爱好者
++1 Money per turn for each ABDL Baby present.
+每有一个ABDL宝宝在场，每回合+1金钱。
+Masochist
+受虐狂
++1 Fame per turn and +1 Money per turn if at least one Dominant is present.
+如果至少一个支配者在场，每回合+1声望，每回合+1金钱。
+Feet Worshiper
+足崇拜者
++2 Money per turn if at least one Porn Actress or ABDL Mommy is present.
+如果至少有一个色情女演员或者ABDL妈咪在场，每回合+2金钱。
+Fin-Dom Simp
+取款机小虾奴
++1 Money per turn for each Dominant present, maximum of +3.
+如果至少一个支配者在场，每回合+1金钱，最大+3。
+Fin-Dom Whale
+取款机大鲸奴
++2 Money per turn for each Mistress present.  Draw a card when she enters your club.
+每有一个女主人在场，每回合+2金钱。当她进入你的俱乐部时，抽一张卡牌。
+Porn Addict
+色情成瘾者
++1 Money per turn for each Porn member present.
+每有一个色情会员在场，每回合+1金钱
+Porn Amateur
+业余色情工作者
+<F>I'll be the next Marylin Cumroe.
+<F>我就是下一个玛丽莲·猛撸。
+Porn Movie Director
+色情电影导演
++1 Fame per turn and +1 Money per turn for each Porn Actress present.
+每有一个色情演员在场，每回合+1声望，每回合+1金钱。
+Porn Lesbian
+色情女同性恋
++1 Fame per turn if at least one other Porn Actress is present.
+至少有一个其他色情演员在场，每回合+1声望。
+Porn Veteran
+色情老手
+<F>My body count?  You don't want to know.
+<F>我上过多少人？你不会想知道的。
+Porn Star
+色情明星
+<F>My father would not approve, until I got him a new house.
+<F>我爸不会同意的，直到我给他买了新房子。
+Cam Girl
+直播女孩
+Draw a card when she enters your club.
+当她进入你的俱乐部时，抽一张卡牌。
+Rookie Maid
+菜鸟女仆
+<F>I can't wait for the sorority initiation.
+<F>我等不及参加协会入会式了。
+Coat Check Maid
+衣帽女仆
+<F>Do not lose your receipt ticket.
+<F>不要弄丢你的收据。
+Regular Maid
+常规女仆
+<F>Should I refresh your drink Miss?
+<F>要续杯饮料吗，女士？
+French Maid
+法国女仆
+<F>Pour un service impécable et coquin.
+<F>（法语）为您带来无可挑剔的调皮服务。
+Head Maid
+女仆长
++1 Fame per turn for each other Maid present.
+每有一个女仆在场，每回合+1声望。
+Confused Maid
+迷糊女仆
+<F>I've tried three dusters but this toilet is still clogged.
+<F>我用过三个掸子了但是这个马桶还是堵着的。
+Curious Patient
+好奇病人
+<F>Why are the walls padded?
+<F>为什么墙壁有软垫？
+Part-Time Patient
+业余病人
++6 Money when she enters your club.
+当她进入你的俱乐部时，+6金钱。
+Novice Nurse
+菜鸟护士
++1 Fame per turn for each Asylum Patient present.
+每有一个收容所病人在场，每回合+1声望。
+Commited Patient
+忠诚病人
+<F>My jacket is never tight enough.
+<F>我的拘束衣永远不够紧。
+Veteran Nurse
+老练护士
++2 Fame per turn for each Asylum Patient present.
+每有一个收容所病人在场，每回合+2声望。
+Permanent Patient
+永久病人
+<F>Monday exam is quite similar to therapy Tuesday.
+<F>周一的检查和周二的治疗差不多。
+Doctor
+医生
++3 Fame per turn for each Asylum Patient present.
+每有一个收容所病人在场，每回合+3声望。
+Picky Nurse
+难伺候的护士
+Only enters if 2 Asylum Patient or more are present.  Leaves if there are less than 2 Asylum Patient.
+如果有2个或更多收容所病人在场，才能进场。如果少于2个收容所病人在场，则会离开。
+Amateur Rigger
+业余绳师
+<F>Purple hands?  I'm sure it's normal.
+<F>手发紫？我确定这是正常的。
+Domme
+支配者
+<F>Your knees will be sore tonight.
+<F>今晚你的膝盖会悲鸣。
+Madam
+夫人
+<F>I will take care of your needs and your money.
+<F>我会照顾你的需求，和你的钱。
+<F>This collar will remind you of my power.
+<F>这项圈会让你想起我的力量。
+Dominatrix
+女王
+<F>Bring your credit card slave.
+<F>带上你的信用卡，奴隶。
+Mistress Sophie
+女主人Sophie
+<F>Votre douleur est mon plaisir.
+<F>（法语）你的痛苦就是我的快乐。
+Scammer
+骗子
+<F>This new crypto will change everything.
+<F>这种新的加密会改变一切。
+Pyramid Schemer
+传销骗子
+<F>You recruit five friends, who recruit five friends, who...
+<F>你召集了五个朋友，这些人召集了五个朋友，这些人召集了五个朋友
+Ponzi Schemer
+庞氏骗子
+<F>Trust me, this police ankle bracelet is only a kink of mine.
+<F>相信我，这个警用脚链不是真的，这只是我的癖好。
+Party Pooper
+派对冷场客
+<F>Why is everyone so boring nowadays?
+<F>为什么最近大家都这么无聊。
+College Dropout
+大学肄业人
+-1 Fame per turn for each College Student present.
+每有一个大学学生在场，每回合-1声望。
+Union Leader
+工会领袖
+-1 Money per turn for each Maid and Staff present.
+每有一个女仆和工作人员在场，每回合-1金钱。
+No-Fap Advocate
+不撸倡议者
+-2 Fame per turn for each Porn Actress present.
+每有一个色情演员在场，每回合-2声望。
+Pandora Infiltrator
+潘多拉潜入者
+<F>Pssssst, you want to try a real BDSM club?
+<F>嘘——你想试试一个真正的BDSM俱乐部吗？
+Uncontrollable Sub
+失控顺从者
+-1 Fame per turn for each Dominant present.  -1 Fame per turn for each Mistress present.
+每有一个支配者在场，每回合-1声望。每有一个女主人在场，每回合-1声望。
+Baby Girl
+女宝宝
++1 Money per turn if at least one ABDL Mommy is present.
+如果至少一个ABDL妈咪在场，每回合+1金钱。
+Caring Mother
+贴心妈妈
+<F>Mother do you think they'll try to break my balls.
+<F>妈妈，你觉得她们会弄坏我的球球吗。
+Diaper Baby
+尿布宝宝
++3 Money per turn if at least one Maid is present.
+如果至少一个女仆在场，每回合+3金钱。
+Sugar Baby
+糖果宝贝
+<F>This baby wants a diamond pacifier.
+<F>这个宝贝想要一个钻石奶嘴。
+Babysitter
+保姆
++2 Fame per turn for each ABDL Baby present.
+每有一个ABDL宝宝在场，每回合+2声望。
+Soap Opera Mother
+肥皂剧妈妈
++25 Fame when she enters your club if at least one ABDL Baby is present.
+如果至少一个ABDL宝宝在场，当她进入你的俱乐部时，+25声望。
+Amanda
+Amanda
+<F>I never thought I would find a second home in this perverted place.
+<F>我没想到在这种色情的地方能找到第二个家。
+Sarah
+Sarah
++2 Fame per turn if Amanda or Mistress Sophie is present.  -2 Fame per turn if Sidney is present.
+如果Amanda或者女主人Sophie在场，每回合+2声望。如果Sidney在场，每回合-2声望。
+Sidney
+Sidney
+<F>Anyone that calls me Piggy will end up in a hogtie.
+<F>叫我小猪的都会被五花大绑。
+Jennifer
+Jennifer
+Select and remove one member from your club before she enters.
+当她进入你的俱乐部时，从你的俱乐部里选择并一个会员。
+Select a member from your club to remove before Jennifer enters.
+在Jennifer进场前，从你的俱乐部里选择一个会员移除。
+College Freshwoman
+大学女新生
++1 Fame per turn if Julia is present.  +1 Fame per turn if Yuki is present.
+如果Julia在场，每回合+1声望。如果Yuki在场，每回合+1声望。
+College Nerd
+大学书呆子
++1 Money per turn if Julia is present.  +1 Money per turn if Yuki is present.
+如果Julia在场，每回合+1金钱。如果Yuki在场，每回合+1金币。
+Hidden Genius
+隐藏天才
++5 Fame per turn if Mildred is present.
+如果Mildred在场，每回合+5声望
+Substitute Teacher
+代课老师
++1 Fame per turn for each College Student present.
+每有一个大学学生在场，每回合+1声望。
+Julia
+Julia
+<F>Seeing them learn and grow is magnifico.
+<F>看着她们学习成长，真是奇迹。
+Yuki
+Yuki
+<F>You cannot learn with a closed mind or closed legs.
+<F>闭上脑子或者闭上腿，你都无法学习。
+Mildred
+Mildred
+<F>In my class, silence is gold and will be enforced.
+<F>在我的课上，沉默是金，并且强制执行。
+Sam the Busty Cow
+大奶牛Sam
+<F>Got Milk?
+<F>有牛奶吗?
+Suki
+Suki
++1 Fame per turn if at least one maid is present.
+如果至少一个女仆在场，每回合+1声望。
+Angela
+Angela
+<F>Hmms nya~ Could I interest you in a lewd potion mew?~
+<F>呼喵~我可以让你对色色药水感兴趣吗喵~
+Scratch and Win
+刮刮彩
++7 Money.
++7金钱。
+Kinky Garage Sale
+变态车库销售会
++12 Money.
++12金钱。
+Second Mortgage
+次级贷款
++20 Money.
++20金币。
+Foreign Investment
+外部投资
++30 Money.
++30金钱。
+Cat Burglar
+入室盗贼
+Steals up to 4 Money from opponent.  Money must be positive.  Won't work if opponent has Police.
+从对手偷取至多4金钱。金钱必须是正数。如果对手有警察，则不生效。
+Money Heist
+金钱大盗
+Steals up to 12 Money from opponent.  Money must be positive.  Won't work if opponent has Police.
+从对手偷取至多12金钱。金钱必须是正数。如果对手有警察，则不生效。
+BDSM Ball
+BDSM舞会
++1 Fame for each member that's not Dominant, Liability, Maid or Staff.
+每有一个不是支配者、闹事者、女仆或者工作人员的会员，+1声望。
+Vampire Ball
+吸血鬼舞会
++3 Fame for each member that's not Dominant, Liability, Maid or Staff.
+每有一个不是支配者、闹事者、女仆或者工作人员的会员，+3声望。
+Straitjacket Saturday
+拘束衣周末
++4 Money for each Asylum Patient and Asylum Nurse.
+每有一个收容所病人和收容所护士，+4金钱。
+Charity Auction
+慈善拍卖
+Select and remove one member from your club, gain 1 Fame per building level.
+从你的俱乐部选择并移除一个会员，每有一个建筑等级，获得1声望。
+Select a member from your club to remove for Fame.
+从你的俱乐部选择一个会员，移除以换取声望。
+Slave Auction
+奴隶拍卖
+Select and remove one member from your club, gain 1 Money per building level.
+从你的俱乐部选择并移除一个会员，每有一个建筑等级，获得1金钱。
+Select a member from your club to remove for Money.
+从你的俱乐部选择一个会员，移除以换取金钱。
+College Bash
+大学狂欢
++2 Fame for each College Girl.  Extra +2 Fame if Sidney is present.
+每有一个大学学生+2声望。如果Sidney在场，额外+2声望。
+Ransomware
+勒索软件
+Opponent loses 5 Money per building level.  Cannot be played if your opponent has Amanda or Jennifer.
+对手每有一个建筑等级失去5金钱。如果你的对手有Amanda或者Jennifer不能打出。
+Shibari Evening
+绳艺之夜
++1 Fame for each Non-Dominant members in your club.  Extra +1 Fame if Rope Sensei is present.
+你的俱乐部里每有一个非支配者会员+1声望。如果绳艺老师在场，额外+1声望。
+Moving Out of Town
+搬出城市
+Remove any member from your opponent club.
+从你对手的俱乐部里移除任一会员。
+Select a member from your opponent club to remove.
+从你对手的俱乐部里选择一个会员移除。
+Select a member from your opponent's club to kidnap.
+从你对手的俱乐部里选择一个会员绑架。
+Virtual Meeting
+虚拟聚会
+Draw 2 cards
+抽2张卡牌
+Weekend Meeting
+周末聚会
+Draw 3 cards
+抽3张卡牌
+Fancy Meeting
+奢华聚会
+Draw 5 cards
+抽5张卡牌
+Prank
+恶作剧
+Your opponent discards 2 random cards.
+你的对手弃2张随机卡牌。
+Sabotage
+蓄意破坏
+Your opponent discards 4 random cards.
+你的对手弃4张随机卡牌。
+Nursery Night
+幼儿之夜
++3 Money for each ABDL Baby, ABDL Mommy and Maid in your club.
+你的俱乐部里每有一个ABDL宝宝、ABDL妈咪和女仆，+3金钱。
+Bad Press
+负面新闻
+For 3 turns, your opponent gains no Fame at the end of turn.  Cancels opponent Clever Marketing.
+在3回合内，你的对手在回合结束时不会获得声望。取消对手的精妙营销。
+No Fame is gained because of OPPONENTPLAYER Bad Press event.
+由于OPPONENTPLAYER的负面新闻事件，没有获得声望。
+Clever Marketing
+精妙营销
+For 3 turns, you gain double Fame at the end of turn.  Cancels opponent Bad Press.
+在3回合内，你在回合结束时获得双倍声望。取消对手的负面新闻。
+Fame gained is doubled because of SOURCEPLAYER Clever Marketing event.
+由于SOURCEPLAYER的精妙营销事件，获得声望。翻倍1
+Repay Loan
+偿付借贷
+For 3 turns, your opponent gains no Money at the end of turn.  Cancels opponent Bank Loan.
+在3回合内，你的对手在回合结束时不会获得金钱。取消对手的银行贷款。
+No Money is gained because of OPPONENTPLAYER Repay Loan event.
+由于OPPONENTPLAYER的偿付借贷事件，没有金钱收入。
+Bank Loan
+银行贷款
+For 3 turns, you gain double Money at the end of turn.  Cancels opponent Repay Loan.
+在3回合内，你在回合结束时获得双倍金钱。取消对手的偿付借贷。
+Money gained is doubled because of SOURCEPLAYER Bank Loan event.
+由于OPPONENTPLAYER的银行贷款事件，金钱收入翻倍。
+Teamwork
+合作
+For 4 turns, you draw an extra card each time you draw a card.
+在4回合内，每当你抽一张卡牌时，你额外抽一张卡牌。
+Overtime
+加班
+For 3 turns, you can play an extra card.
+在3回合内，你可以额外打出一张卡牌。
+Porn Convention
+色情大会
+For 3 turns, all players gain 3 Fame for each Porn Actress in their club at end of turn.
+在3回合内，所有玩家在回合结束时，俱乐部中每有一个色情演员，获得3声望。
+SOURCEPLAYER gains AMOUNT Fame from the Porn Convention.
+SOURCEPLAYER从色情大会中获得了AMOUNT声望。
+Kidnapping
+绑架
+Remove any member from your opponent club.  You lose 2 Money for each opponent building level.
+从你对手的俱乐部里移除任一会员。对手每有一个建筑等级，你失去2金钱。
+Pandora's Box
+潘多拉魔盒
+All players discard their current hand and draw 5 new cards.
+所有玩家弃掉当前的手牌，抽5张新的卡牌。
+SOURCEPLAYER opens Pandora's Box.  All players discard their hand and draw 5 new cards.
+SOURCEPLAYER打开了潘多拉魔盒。所有玩家弃掉手牌，并抽五张新的卡牌。
+Toy Box
+玩具箱
++3 Money and draw a card.
++3金钱并抽1张牌。
+Restrain
+束缚
+For 3 turns, you nor your opponent can play Events. Cancels all Events.
+在3回合内，你和你的对手都不能打出事件。取消所有事件。
+Detective
+侦探
+For each card your opponent draws gain 1 Money. If no Liability are present gain 1 Fame and 1 Money instead.
+你的对手每抽一张牌，获得1金钱。如果没有闹事者在场，改为获得1声望和1金钱。
+Launder
+跑分佬
+A Criminal must be present. Lose all your Money. +1 Fame for every 3 Money lost.
+必须有一个罪犯在场。失去你所有的金钱。每失去3金钱+1声望。
+Big Baby
+大宝贝
++1 Money if opponent has more cards in their hand. Opponent draws a card when she enters your club.
+如果对手的手牌中卡牌更多，+1金钱。当她进入你的俱乐部时，对手抽一张牌。
