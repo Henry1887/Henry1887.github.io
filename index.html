@@ -1,47 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>APK Key Finder</title>
+    <title>APK/Folder Key Finder</title>
 </head>
-
 <body>
-    <h1>APK Key Finder</h1>
+    <h1>APK/Folder Key Finder</h1>
+
+    <h2>Upload a single APK file</h2>
     <input type="file" id="fileInput" accept=".apk">
     <button onclick="analyzeFile()">Analyze APK</button>
+
+    <h2>Or upload a folder of files</h2>
+    <input type="file" id="folderInput" webkitdirectory>
+    <button onclick="analyzeFolder()">Analyze Folder</button>
+
     <pre id="output"></pre>
 
     <script>
         const ES3Defaults = new Uint8Array([0x45, 0x53, 0x33, 0x44, 0x65, 0x66, 0x61, 0x75, 0x6C, 0x74, 0x73]);  // "ES3Defaults"
         const SaveFileEs3 = new Uint8Array([0x53, 0x61, 0x76, 0x65, 0x46, 0x69, 0x6C, 0x65, 0x2E, 0x65, 0x73, 0x33]);  // "SaveFile.es3"
-
-        // Function to read file and analyze
+        
+        // Analyze a single APK file
         function analyzeFile() {
             const fileInput = document.getElementById('fileInput');
             const file = fileInput.files[0];
             if (!file) {
-                alert('Please select a file');
+                alert('Please select an APK file');
                 return;
             }
 
             const reader = new FileReader();
             reader.onload = function (event) {
-                const arrayBuffer = event.target.result;
-                const byteArray = new Uint8Array(arrayBuffer);
-
-                const output = document.getElementById('output');
-                const key = searchKey(byteArray);
-
-                if (key) {
-                    output.textContent = "Found key: " + key;
-                } else {
-                    output.textContent = "Key not found";
-                }
+                const byteArray = new Uint8Array(event.target.result);
+                analyzeByteArray(byteArray);
             };
-
             reader.readAsArrayBuffer(file);
+        }
+
+        // Analyze all files in a folder
+        function analyzeFolder() {
+            const folderInput = document.getElementById('folderInput');
+            const files = folderInput.files;
+            if (files.length === 0) {
+                alert('Please select a folder');
+                return;
+            }
+
+            let found = false;
+            const output = document.getElementById('output');
+            output.textContent = "Analyzing folder...\n";
+
+            // Iterate through all files in the folder
+            for (const file of files) {
+                const reader = new FileReader();
+                reader.onload = function (event) {
+                    if (found) return;
+
+                    const byteArray = new Uint8Array(event.target.result);
+                    const key = searchKey(byteArray);
+
+                    if (key) {
+                        found = true;
+                        output.textContent = `Found key in ${file.name}: ` + key;
+                    }
+                };
+                reader.readAsArrayBuffer(file);
+            }
+        }
+
+        // Analyzes a byte array
+        function analyzeByteArray(byteArray) {
+            const output = document.getElementById('output');
+            const key = searchKey(byteArray);
+
+            if (key) {
+                output.textContent = "Found key: " + key;
+            } else {
+                output.textContent = "Key not found";
+            }
         }
 
         // Function to search the key
@@ -50,8 +88,8 @@
 
             for (let i = 0; i <= byteArray.length - ES3Defaults.length; i++) {
                 if (compareArrays(byteArray, ES3Defaults, i)) {
-                    // Skip bytes until we find a printable character
                     let j = i + ES3Defaults.length;
+
                     while (j < i + ES3Defaults.length + maxSkip && j < byteArray.length) {
                         if (isPrintable(byteArray[j])) {
                             break;
@@ -59,11 +97,9 @@
                         j++;
                     }
 
-                    // Check for "SaveFile.es3"
                     if (compareArrays(byteArray, SaveFileEs3, j)) {
                         j += SaveFileEs3.length;
 
-                        // Skip bytes until we find another printable character
                         while (j < i + ES3Defaults.length + maxSkip && j < byteArray.length) {
                             if (isPrintable(byteArray[j])) {
                                 return extractString(byteArray, j);
@@ -101,5 +137,4 @@
         }
     </script>
 </body>
-
 </html>
