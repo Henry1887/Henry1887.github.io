@@ -1,97 +1,105 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>EasySave3 Key Extractor</title>
-    
+
     <!-- Bootstrap CSS -->
-    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
-    
+    <link
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
     <!-- Custom CSS -->
     <style>
-        body {
-            background-color: #1f1f1f;
-            color: #e0e0e0;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
+      body {
+        background-color: #1f1f1f;
+        color: #e0e0e0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
 
-        .container {
-            background-color: #2e2e2e;
-            padding: 2rem;
-            border-radius: 10px;
-            box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.5);
-            max-width: 500px;
-            width: 100%;
-        }
+      .container {
+        background-color: #2e2e2e;
+        padding: 2rem;
+        border-radius: 10px;
+        box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.5);
+        max-width: 500px;
+        width: 100%;
+      }
 
-        h1 {
-            text-align: center;
-            margin-bottom: 1.5rem;
-            font-weight: 700;
-            font-size: 1.8rem;
-        }
+      h1 {
+        text-align: center;
+        margin-bottom: 1.5rem;
+        font-weight: 700;
+        font-size: 1.8rem;
+      }
 
-        h2 {
-            font-size: 1.2rem;
-            margin-bottom: 1rem;
-            text-align: center;
-        }
+      h2 {
+        font-size: 1.2rem;
+        margin-bottom: 1rem;
+        text-align: center;
+      }
 
-        .custom-file-input {
-            margin-bottom: 1rem;
-        }
+      .custom-file-input {
+        margin-bottom: 1rem;
+      }
 
-        button {
-            width: 100%;
-            position: relative;
-            overflow: hidden;
-        }
+      button {
+        width: 100%;
+        position: relative;
+        overflow: hidden;
+      }
 
-        .custom-file-label {
-            background-color: #3a3a3a;
-            border-color: #555;
-            color: #e0e0e0;
-        }
+      .custom-file-label {
+        background-color: #3a3a3a;
+        border-color: #555;
+        color: #e0e0e0;
+      }
 
-        .custom-file-input:focus + .custom-file-label {
-            border-color: #777;
-            box-shadow: none;
-        }
+      .custom-file-input:focus + .custom-file-label {
+        border-color: #777;
+        box-shadow: none;
+      }
 
-        #output {
-            background-color: #3a3a3a;
-            padding: 1rem;
-            border-radius: 5px;
-            min-height: 80px;
-            color: #e0e0e0;
-            text-align: center;
-            overflow-wrap: break-word;
-            word-wrap: break-word;
-            word-break: break-all;
-            margin-top: 1rem;
-        }
+      #output {
+        background-color: #3a3a3a;
+        padding: 1rem;
+        border-radius: 5px;
+        min-height: 80px;
+        color: #e0e0e0;
+        text-align: center;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+        word-break: break-all;
+        margin-top: 1rem;
+      }
     </style>
-</head>
-<body>
-
+  </head>
+  <body>
     <div class="container">
-        <h1>Key Extractor</h1>
+      <h1>Key Extractor</h1>
 
-        <h2>Upload an APK File or several Asset Files</h2>
-        <div class="custom-file">
-            <input type="file" class="custom-file-input" id="fileInput" multiple>
-            <label class="custom-file-label" for="fileInput">Choose APK/Asset file(s)</label>
-        </div>
-        <button class="btn btn-primary" id="analyzeButton" onclick="analyzeFiles()">
-            Analyze Files
-        </button>
+      <h2>Upload an APK File or several Asset Files</h2>
+      <div class="custom-file">
+        <input type="file" class="custom-file-input" id="fileInput" multiple />
+        <label class="custom-file-label" for="fileInput"
+          >Choose APK/Asset file(s)</label
+        >
+      </div>
+      <button
+        class="btn btn-primary"
+        id="analyzeButton"
+        onclick="analyzeFiles()"
+      >
+        Analyze Files
+      </button>
 
-        <pre id="output" class="mt-3"></pre>
+      <pre id="output" class="mt-3"></pre>
     </div>
 
     <!-- Bootstrap JS and dependencies -->
@@ -101,107 +109,126 @@
 
     <!-- Custom JavaScript -->
     <script>
-        const ES3Defaults = new Uint8Array([0x45, 0x53, 0x33, 0x44, 0x65, 0x66, 0x61, 0x75, 0x6C, 0x74, 0x73]);  // "ES3Defaults"
-        const SaveFileEs3 = new Uint8Array([0x53, 0x61, 0x76, 0x65, 0x46, 0x69, 0x6C, 0x65, 0x2E, 0x65, 0x73, 0x33]);  // "SaveFile.es3"
+      const ES3Defaults = new Uint8Array([
+        0x45, 0x53, 0x33, 0x44, 0x65, 0x66, 0x61, 0x75, 0x6c, 0x74, 0x73,
+      ]); // "ES3Defaults"
+      const SaveFileEs3 = new Uint8Array([
+        0x53, 0x61, 0x76, 0x65, 0x46, 0x69, 0x6c, 0x65, 0x2e, 0x65, 0x73, 0x33,
+      ]); // "SaveFile.es3"
 
-        document.querySelector('.custom-file-input').addEventListener('change', (e) => {
-            let fileName = e.target.files.length ? Array.from(e.target.files).map(file => file.name).join(', ') : 'Choose file';
-            e.target.nextElementSibling.textContent = fileName;
+      document
+        .querySelector(".custom-file-input")
+        .addEventListener("change", (e) => {
+          let fileName = e.target.files.length
+            ? Array.from(e.target.files)
+                .map((file) => file.name)
+                .join(", ")
+            : "Choose file";
+          e.target.nextElementSibling.textContent = fileName;
         });
 
-        function analyzeFiles() {
-            const fileInput = document.getElementById('fileInput');
-            const files = fileInput.files;
-            const output = document.getElementById('output');
-            const analyzeButton = document.getElementById('analyzeButton');
+      function analyzeFiles() {
+        const fileInput = document.getElementById("fileInput");
+        const files = fileInput.files;
+        const output = document.getElementById("output");
+        const analyzeButton = document.getElementById("analyzeButton");
 
-            if (files.length === 0) {
-                output.textContent = 'Please select an APK file or asset files.';
-                return;
-            }
-
-            toggleLoading(true);
-
-            output.textContent = "Analyzing file(s)...\n";
-            let keys = [];
-
-            Array.from(files).forEach((file) => {
-                const reader = new FileReader();
-                reader.onload = function (event) {
-                    const byteArray = new Uint8Array(event.target.result);
-                    const key = searchKey(byteArray);
-
-                    if (key) {
-                        keys.push(key)
-                    }
-                };
-                reader.readAsArrayBuffer(file);
-            });
-            
-            if (keys.length === 0) {
-                output.textContent = "No plain text key found!"
-            } else if (keys.length === 1) {
-                output.textContent = `Key found: ${keys[0]}`
-            } else if (keys.length > 1) {
-                output.textContent = `Multiple Keys found: ${keys.join(", ")}`
-            }
-
-            toggleLoading(false);
+        if (files.length === 0) {
+          output.textContent = "Please select an APK file or asset files.";
+          return;
         }
 
-        function searchKey(byteArray) {
-            const maxSkip = 64;
+        toggleLoading(true);
+        output.textContent = "Analyzing file(s)...\n";
+        let promises = [];
 
-            for (let i = 0; i <= byteArray.length - ES3Defaults.length; i++) {
-                if (compareArrays(byteArray, ES3Defaults, i)) {
-                    let j = i + ES3Defaults.length;
+        Array.from(files).forEach((file) => {
+          promises.push(
+            new Promise((resolve) => {
+              const reader = new FileReader();
+              reader.onload = function (event) {
+                const byteArray = new Uint8Array(event.target.result);
+                const key = searchKey(byteArray);
+                resolve(key);
+              };
+              reader.readAsArrayBuffer(file);
+            })
+          );
+        });
 
-                    while (j < i + ES3Defaults.length + maxSkip && j < byteArray.length) {
-                        if (isPrintable(byteArray[j])) {
-                            break;
-                        }
-                        j++;
-                    }
+        Promise.all(promises).then((keys) => {
+          toggleLoading(false);
+          keys = keys.filter((key) => key !== null); // Filter out null keys
 
-                    if (compareArrays(byteArray, SaveFileEs3, j)) {
-                        j += SaveFileEs3.length;
+          if (keys.length === 0) {
+            output.textContent = "No plain text key found!";
+          } else if (keys.length === 1) {
+            output.textContent = `Key found: ${keys[0]}`;
+          } else {
+            output.textContent = `Multiple Keys found: ${keys.join(", ")}`;
+          }
+        });
+      }
 
-                        while (j < i + ES3Defaults.length + maxSkip && j < byteArray.length) {
-                            if (isPrintable(byteArray[j])) {
-                                return extractString(byteArray, j);
-                            }
-                            j++;
-                        }
-                    }
+      function searchKey(byteArray) {
+        const maxSkip = 64;
+
+        for (let i = 0; i <= byteArray.length - ES3Defaults.length; i++) {
+          if (compareArrays(byteArray, ES3Defaults, i)) {
+            let j = i + ES3Defaults.length;
+
+            while (
+              j < i + ES3Defaults.length + maxSkip &&
+              j < byteArray.length
+            ) {
+              if (isPrintable(byteArray[j])) {
+                break;
+              }
+              j++;
+            }
+
+            if (compareArrays(byteArray, SaveFileEs3, j)) {
+              j += SaveFileEs3.length;
+
+              while (
+                j < i + ES3Defaults.length + maxSkip &&
+                j < byteArray.length
+              ) {
+                if (isPrintable(byteArray[j])) {
+                  return extractString(byteArray, j);
                 }
+                j++;
+              }
             }
-            return null;
+          }
         }
+        return null;
+      }
 
-        function compareArrays(arr, pattern, offset) {
-            for (let k = 0; k < pattern.length; k++) {
-                if (arr[offset + k] !== pattern[k]) return false;
-            }
-            return true;
+      function compareArrays(arr, pattern, offset) {
+        for (let k = 0; k < pattern.length; k++) {
+          if (arr[offset + k] !== pattern[k]) return false;
         }
+        return true;
+      }
 
-        function extractString(byteArray, start) {
-            let result = "";
-            while (start < byteArray.length && isPrintable(byteArray[start])) {
-                result += String.fromCharCode(byteArray[start]);
-                start++;
-            }
-            return result;
+      function extractString(byteArray, start) {
+        let result = "";
+        while (start < byteArray.length && isPrintable(byteArray[start])) {
+          result += String.fromCharCode(byteArray[start]);
+          start++;
         }
+        return result;
+      }
 
-        function isPrintable(byte) {
-            return byte >= 32 && byte <= 126;
-        }
+      function isPrintable(byte) {
+        return byte >= 32 && byte <= 126;
+      }
 
-        function toggleLoading(isLoading) {
-            const analyzeButton = document.getElementById('analyzeButton');
-            analyzeButton.disabled = isLoading;
-        }
+      function toggleLoading(isLoading) {
+        const analyzeButton = document.getElementById("analyzeButton");
+        analyzeButton.disabled = isLoading;
+      }
     </script>
-</body>
+  </body>
 </html>
