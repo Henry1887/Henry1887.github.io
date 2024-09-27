@@ -156,22 +156,21 @@
           );
         });
 
-        Promise.all(promises).then((keys) => {
+        Promise.all(promises).then((keysArray) => {
           toggleLoading(false);
-          keys = keys.filter((key) => key !== null); // Filter out null keys
+          let allKeys = [].concat(...keysArray).filter((key) => key !== null); // Flatten and filter null keys
 
-          if (keys.length === 0) {
+          if (allKeys.length === 0) {
             output.textContent = "No plain text key found!";
-          } else if (keys.length === 1) {
-            output.textContent = `Key found: ${keys[0]}`;
           } else {
-            output.textContent = `Multiple Keys found: ${keys.join(", ")}`;
+            output.textContent = `Keys found: ${allKeys.join(", ")}`;
           }
         });
       }
 
       function searchKey(byteArray) {
         const maxSkip = 64;
+        let foundKeys = [];
 
         for (let i = 0; i <= byteArray.length - ES3Defaults.length; i++) {
           if (compareArrays(byteArray, ES3Defaults, i)) {
@@ -195,14 +194,17 @@
                 j < byteArray.length
               ) {
                 if (isPrintable(byteArray[j])) {
-                  return extractString(byteArray, j);
+                  const key = extractString(byteArray, j);
+                  foundKeys.push(key); // Store found key
+                  // Continue searching after finding a key
+                  j += key.length; // Move past the found key
                 }
                 j++;
               }
             }
           }
         }
-        return null;
+        return foundKeys.length > 0 ? foundKeys : null; // Return array of keys or null
       }
 
       function compareArrays(arr, pattern, offset) {
