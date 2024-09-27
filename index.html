@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>APK/Folder Key Finder</title>
+    <title>EasySave3 Key Extractor</title>
     
     <!-- Bootstrap CSS -->
     <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
@@ -75,36 +75,20 @@
             word-break: break-all;
             margin-top: 1rem;
         }
-
-        /* Loading Spinner */
-        .spinner-border {
-            display: none;
-            position: absolute;
-            right: 10px;
-            top: 50%;
-            transform: translateY(-50%);
-        }
-
-        button.loading .spinner-border {
-            display: inline-block;
-        }
     </style>
 </head>
 <body>
 
     <div class="container">
-        <h1>Key Finder</h1>
+        <h1>Key Extractor</h1>
 
-        <h2>Upload APK File or Asset Files</h2>
+        <h2>Upload an APK File or several Asset Files</h2>
         <div class="custom-file">
             <input type="file" class="custom-file-input" id="fileInput" accept=".apk,.asset" multiple>
-            <label class="custom-file-label" for="fileInput">Choose APK file(s)</label>
+            <label class="custom-file-label" for="fileInput">Choose APK/Asset file(s)</label>
         </div>
         <button class="btn btn-primary" id="analyzeButton" onclick="analyzeFiles()">
             Analyze Files
-            <div class="spinner-border text-light" role="status">
-                <span class="sr-only">Loading...</span>
-            </div>
         </button>
 
         <pre id="output" class="mt-3"></pre>
@@ -138,30 +122,31 @@
 
             toggleLoading(true);
 
-            let found = false;
-            output.textContent = "Analyzing files...\n";
+            output.textContent = "Analyzing file(s)...\n";
+            let keys = [];
 
             Array.from(files).forEach((file) => {
                 const reader = new FileReader();
                 reader.onload = function (event) {
-                    if (found) return;
-
                     const byteArray = new Uint8Array(event.target.result);
                     const key = searchKey(byteArray);
 
                     if (key) {
-                        found = true;
-                        output.textContent = `Found key in ${file.name}: ${key}`;
-                    } else if (files[files.length - 1] === file) {
-                        output.textContent += `Key not found in any selected files.`;
+                        keys.push(key)
                     }
                 };
                 reader.readAsArrayBuffer(file);
             });
+            
+            if (keys.length === 0) {
+                output.textContent = "No plain text key found!"
+            } else if (keys.length === 1) {
+                output.textContent = `Key found: ${keys[0]}`
+            } else if (keys.length > 1) {
+                output.textContent = `Multiple Keys found: ${keys.join(", ")}`
+            }
 
-            setTimeout(() => {
-                toggleLoading(false);
-            }, 1000); // Delay to allow spinner to show for a moment
+            toggleLoading(false);
         }
 
         function searchKey(byteArray) {
@@ -215,7 +200,6 @@
 
         function toggleLoading(isLoading) {
             const analyzeButton = document.getElementById('analyzeButton');
-            analyzeButton.classList.toggle('loading', isLoading);
             analyzeButton.disabled = isLoading;
         }
     </script>
