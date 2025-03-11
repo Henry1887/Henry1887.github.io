@@ -20,7 +20,7 @@
                     const button = document.createElement("button");
                     button.textContent = `Send ${script}`;
                     button.onclick = () => {
-                        fetch(`./payloads/${script}`)
+                        fetch(`./scripts/${script}`)
                             .then(response => response.text())
                             .then(scriptContent => {
                                 sendPayload(scriptContent);
