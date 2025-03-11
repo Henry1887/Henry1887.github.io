@@ -1,0 +1,10 @@
+{
+  "scripts": [
+    "elf_loader.lua",
+    "ftp_server.lua",
+    "hello_world.lua",
+    "kdata_dumper.lua",
+    "read_klog.lua",
+    "umtx.lua"
+  ]
+}
