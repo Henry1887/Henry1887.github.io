@@ -34,9 +34,15 @@
             }
         }
 
+        function getWebSocketUrl() {
+            // Get user-defined IP and port from input fields
+            const ip = document.getElementById('ip').value || '127.0.0.1';  // Default to localhost if empty
+            const port = document.getElementById('port').value || '9026';    // Default to 9026 if empty
+            return `ws://${ip}:${port}`;
+        }
+
         function sendPayload(payload) {
-            const ip = "127.0.0.1";
-            const port = 9026;
+            const url = getWebSocketUrl();
             const sizeBuffer = new ArrayBuffer(8);
             const sizeView = new DataView(sizeBuffer);
             sizeView.setBigUint64(0, BigInt(payload.length), true);
@@ -45,7 +51,7 @@
             finalBuffer.set(new Uint8Array(sizeBuffer), 0);
             finalBuffer.set(payloadBuffer, sizeBuffer.byteLength);
 
-            socket = new WebSocket(`ws://${ip}:${port}`);
+            socket = new WebSocket(url);
             socket.binaryType = "arraybuffer";
 
             socket.onopen = () => {
@@ -94,9 +100,19 @@
 </head>
 <body>
     <h2>Send Lua Payload</h2>
+    
+    <!-- Input fields for IP and Port -->
+    <label for="ip">IP Address:</label>
+    <input type="text" id="ip" placeholder="Enter IP" value="127.0.0.1">
+    <br>
+    <label for="port">Port:</label>
+    <input type="text" id="port" placeholder="Enter Port" value="9026">
+    <br>
+
     <div id="buttons-container">
         <!-- Buttons will be dynamically added here -->
     </div>
+
     <button onclick="closeConnection()">Close Connection</button>
 </body>
 </html>
