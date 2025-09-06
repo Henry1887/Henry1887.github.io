@@ -9,28 +9,17 @@
     "returnToTopLabel": "Return to top",
 
     "guide": "Guide",
-    "extras": "Extras",
     "other": "Other",
     "pages": {
-        "checking-for-cfw": "Checking for CFW",
         "credits": "Credits",
-        "dumping-titles-and-game-cartridges": "Dumping Titles and Game Cartridges",
         "faq": "FAQ",
         "finalizing-setup": "Finalizing Setup",
-        "flashing-ntrboot-(3ds-multi-system)": "Flashing ntrboot (3DS Multi System)",
-        "flashing-ntrboot-(3ds-single-system)": "Flashing ntrboot (3DS Single System)",
-        "flashing-ntrboot-(dsi)": "Flashing ntrboot (DSi)",
-        "flashing-ntrboot-(nds)": "Flashing ntrboot (NDS)",
         "get-started": "Get Started",
-        "godmode9-usage": "GodMode9 Usage",
         "installing-eventhorizon": "Installing Eventhorizon",
         "key-information": "Key Information",
         "multiple-options": "Multiple Options",
-        "ntrboot": "ntrboot",
         "privacy-policy": "Privacy Policy",
-        "region-changing": "Region Changing",
         "site-navigation": "Site Navigation",
         "troubleshooting": "Troubleshooting",
-        "uninstall-cfw": "Uninstall CFW"
     }
 }

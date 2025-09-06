@@ -1,8 +1,4 @@
-# 3ds.hacks.guide
-
-A complete guide to 3DS (and 2DS) custom firmware, from stock to boot9strap.
-
-https://3ds.hacks.guide/
+# A complete guide to Meta Quest Rooting
 
 ## Running the site locally
 
@@ -12,8 +8,8 @@ This requires the following installed on your system:
 To test the website locally, clone the source code:
 
 ```sh
-git clone https://github.com/hacks-guide/Guide_3DS --recurse-submodules
-cd Guide_3DS
+git clone https://github.com/Henry1887/Henry1887.github.io --recurse-submodules
+cd Henry1887.github.io
 ```
 
 Then simply run the following commands:

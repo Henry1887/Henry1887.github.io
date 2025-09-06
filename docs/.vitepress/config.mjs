@@ -20,7 +20,7 @@ export default defineConfig({
     root: i18n.en_US,
   },
   sitemap: {
-    hostname: 'https://3ds.hacks.guide'
+    hostname: 'https://henry1887.github.io'
   },
   themeConfig: {
     outline: {
@@ -32,7 +32,7 @@ export default defineConfig({
     },
     socialLinks: [
       { icon: 'discord', link: 'https://discord.gg/ABCXxDyqrH' },
-      // { icon: 'github', link: 'https://github.com/hacks-guide/Guide_3DS' }
+      { icon: 'github', link: 'https://github.com/Henry1887/Henry1887.github.io' }
     ]
   },
   vite: {
